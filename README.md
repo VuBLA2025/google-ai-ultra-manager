@@ -2,6 +2,8 @@
 
 Công cụ giao diện desktop (Tkinter) kết hợp lõi **Ultra one-shot stack** (`ULTRA\免费区`) với quy trình quản lý trực quan theo kiểu `Pro Trial Manager`: quét danh sách Pro Trial miễn phí và gói Google AI Ultra qua Billing 9.1.0, tùy chọn chế độ, sắp xếp thứ tự đăng ký và mở Play Checkout một lần.
 
+**Cần hỗ trợ liên hệ:** Tele [@vubla1205](https://t.me/vubla1205)
+
 ## Chức năng chính
 
 - **Chọn thiết bị, kiểm tra môi trường & xóa tài khoản**: Tự nhận diện giả lập (MuMu, LDPlayer, BlueStacks, Android SDK), hiển thị serial + email Google đang đăng nhập, kiểm tra nhanh Python / Frida / ADB / Root / Play Store / Google One / `module_910.apk`, và nút **Xóa tài khoản** đăng xuất nhanh tài khoản Google trên giả lập.
@@ -35,3 +37,7 @@ Công cụ giao diện desktop (Tkinter) kết hợp lõi **Ultra one-shot stack
 - Kiểm tra môi trường CLI: `python ultra_core.py --env`
 - Xóa tài khoản Google trên thiết bị qua CLI: `python ultra_core.py --remove-account`
 - Chạy unit test: `python -m unittest discover -v`
+
+## Hỗ trợ
+
+- Cần hỗ trợ liên hệ: Tele [@vubla1205](https://t.me/vubla1205)

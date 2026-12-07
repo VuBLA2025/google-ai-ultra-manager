@@ -20,6 +20,7 @@ DONATE_BANK = "TPBank"
 DONATE_ACCOUNT_NAME = "BUI LE ANH VU"
 DONATE_ACCOUNT_NUMBER = "0263 4039 401"
 DONATE_ACCOUNT_RAW = "02634039401"
+SUPPORT_CONTACT = "Cần hỗ trợ liên hệ: Tele @vubla1205"
 
 
 class EventLog:
@@ -436,7 +437,7 @@ class UltraManager:
         shell.bind("<Configure>", lambda event: self._update_wraplengths(event.width))
         ttk.Label(
             shell,
-            text="Lưu ý: Công cụ chỉ gửi giỏ hàng và mở màn hình thanh toán Google Play. Bạn tự kiểm tra giá và bấm Đăng ký trên giả lập.",
+            text="Lưu ý: Công cụ chỉ gửi giỏ hàng và mở màn hình thanh toán Google Play. Bạn tự kiểm tra giá và bấm Đăng ký trên giả lập.  |  " + SUPPORT_CONTACT,
             style="Muted.TLabel",
             wraplength=960,
         ).grid(row=7, column=0, sticky="w", pady=(4, 0))
@@ -1158,6 +1159,11 @@ class UltraManager:
             style="Card.TLabel",
             font=("Segoe UI", 10, "bold"),
         ).pack(anchor="w")
+        ttk.Label(
+            panel,
+            text=SUPPORT_CONTACT,
+            style="CardMuted.TLabel",
+        ).pack(anchor="w", pady=(2, 0))
 
         self.donate_status = tk.StringVar(master=win, value="")
         ttk.Label(panel, textvariable=self.donate_status, style="ProBadge.TLabel").pack(anchor="w", pady=(2, 8))
