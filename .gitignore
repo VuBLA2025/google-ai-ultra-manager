@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.donate_prefs.json
+_env.local.bat
+multiline-ultra-report/
+*.log
+*.tmp
